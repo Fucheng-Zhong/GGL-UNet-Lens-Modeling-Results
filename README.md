@@ -132,6 +132,8 @@ Euclid previews use the VIS+J rendering; KiDS previews use gri colors (R=i, G=r,
 
 Add the associated paper citation and data-release DOI when available. Cite the original Euclid/KiDS data products as well as the modeling work when using these results.
 
-## Usage terms
+## License
 
-An explicit license for the derived tables and figures should be chosen by the authors before public release. The code repository and the original survey products may have separate licensing and attribution requirements; this README does not assign a license to either.
+The original contributions in this repository, including the derived parameter tables and documentation, are released under the [MIT License](LICENSE). Copyright (c) 2026 Fucheng Zhong.
+
+Underlying Euclid/KiDS survey imagery retains its original licensing and attribution requirements; the MIT license does not replace those terms.
