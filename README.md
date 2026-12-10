@@ -130,7 +130,7 @@ Euclid previews use the VIS+J rendering; KiDS previews use gri colors (R=i, G=r,
 
 ## Reproducibility and citation
 
-The supplied `reconstruction_prior.yaml` files were prepared for reconstruction from the exported best-fit tables, with bounds expanded to contain those values. They are not guaranteed to reproduce the original optimization bounds. The original run-specific optimizer provenance and exact fitting code commit are not included in these compact exports. Add the associated paper citation and data-release DOI when available. Cite the original Euclid/KiDS data products as well as the modeling work when using these results.
+Add the associated paper citation and data-release DOI when available. Cite the original Euclid/KiDS data products as well as the modeling work when using these results.
 
 ## Usage terms
 
