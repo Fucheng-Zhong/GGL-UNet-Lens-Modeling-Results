@@ -1,0 +1,480 @@
+euclid:
+  T:
+  - 2264.0
+  - 348.8
+  - 348.8
+  - 348.8
+  band_num: 4
+  bands:
+  - euclid_vis
+  - euclid_y
+  - euclid_j
+  - euclid_h
+  fov: 12.8
+  fwhm:
+  - 0.2
+  - 0.48
+  - 0.5
+  - 0.54
+  image_size: 128
+  light_size_reference_band: euclid_vis
+  limt_mags:
+  - 26.0
+  - 23.8
+  - 24.0
+  - 24.0
+  pixel_scale: 0.1
+  product: MER
+  release: Q1
+  zeropoints:
+  - 25.72
+  - 25.04
+  - 25.26
+  - 25.21
+hst_acs_f814w:
+  T:
+  - 2028.0
+  band_num: 1
+  bands:
+  - hst_acs_f814w
+  fov: 6.4
+  fwhm:
+  - 0.09
+  gain:
+  - 1.0
+  image_size: 128
+  limt_mags:
+  - 27.2
+  pixel_scale: 0.05
+  read_noise_electrons:
+  - 0.0
+  sky_rate_electrons:
+  - 0.05
+  zeropoints:
+  - 25.94
+kids:
+  T:
+  - 1000
+  - 900
+  - 1800
+  - 1200
+  band_num: 4
+  bands:
+  - u
+  - g
+  - r
+  - i
+  fov: 12.8
+  fwhm:
+  - 1.0
+  - 0.9
+  - 0.7
+  - 0.8
+  image_size: 64
+  limt_mags:
+  - 24.3
+  - 25.1
+  - 24.9
+  - 23.8
+  pixel_scale: 0.2
+  zeropoints:
+  - 30.0
+  - 30.0
+  - 30.0
+  - 30.0
+lens_prior:
+  lens_light_model.PA:
+    fitting:
+      bounds:
+      - -0.6722995924949646
+      - 3.813888518810272
+    sampling:
+      bounds:
+      - -0.6283185307179586
+      - 3.7699111843077517
+      range:
+      - -0.6283185307179586
+      - 3.7699111843077517
+    trainable: true
+    type: uniform
+  lens_light_model.Re:
+    fitting:
+      bounds:
+      - 0.020273026153445242
+      - 3.6110465190559626
+    sampling:
+      bounds:
+      - 0.05
+      - 3.58
+      range:
+      - 0.05
+      - 3.58
+    trainable: true
+    type: uniform
+  lens_light_model.n:
+    fitting:
+      bounds:
+      - 0.4144567149877548
+      - 10.797403643727302
+    sampling:
+      bounds:
+      - 0.5
+      - 10.7
+      range:
+      - 0.5
+      - 10.7
+    trainable: true
+    type: uniform
+  lens_light_model.q:
+    fitting:
+      bounds:
+      - 0.27678379625082017
+      - 1.0071591117978096
+    sampling:
+      bounds:
+      - 0.28
+      - 1.0
+      range:
+      - 0.28
+      - 1.0
+    trainable: true
+    type: uniform
+  lens_light_model.x0:
+    fitting:
+      bounds:
+      - -0.807159469127655
+      - 0.9366779780387878
+    sampling:
+      bounds:
+      - -1.4
+      - 1.4
+      range:
+      - -1.4
+      - 1.4
+    trainable: true
+    type: uniform
+  lens_light_model.y0:
+    fitting:
+      bounds:
+      - -1.0713979053497313
+      - 0.6750010299682617
+    sampling:
+      bounds:
+      - -1.4
+      - 1.4
+      range:
+      - -1.4
+      - 1.4
+    trainable: true
+    type: uniform
+  mass_model.PA:
+    fitting:
+      bounds:
+      - -0.6722813975811005
+      - 3.8137409818172454
+    sampling:
+      bounds:
+      - -0.6283185307179586
+      - 3.7699111843077517
+      range:
+      - -0.6283185307179586
+      - 3.7699111843077517
+    trainable: true
+    type: uniform
+  mass_model.gamma:
+    fitting:
+      bounds:
+      - 1.1097186946868896
+      - 2.999999
+    sampling:
+      bounds:
+      - 1.001
+      - 2.999
+      range:
+      - 1.001
+      - 2.999
+    trainable: true
+    type: uniform
+    val: 2.0
+  mass_model.q:
+    fitting:
+      bounds:
+      - 0.2730784660577774
+      - 1.002351080775261
+    sampling:
+      bounds:
+      - 0.28
+      - 1.0
+      range:
+      - 0.28
+      - 1.0
+    trainable: true
+    type: uniform
+  mass_model.theta0:
+    fitting:
+      bounds:
+      - 0.015939451828598974
+      - 2.6513959466665984
+    sampling:
+      bounds:
+      - 0.01
+      - 3.56
+      range:
+      - 0.01
+      - 3.56
+    trainable: true
+    type: uniform
+    val: 1.0
+  mass_model.x0:
+    fitting:
+      bounds:
+      - -0.9220941972732544
+      - 0.9169069242477417
+    sampling:
+      bounds:
+      - -1.4
+      - 1.4
+      range:
+      - -1.4
+      - 1.4
+    trainable: true
+    type: uniform
+  mass_model.y0:
+    fitting:
+      bounds:
+      - -0.8979248386621476
+      - 0.6885780078172684
+    sampling:
+      bounds:
+      - -1.4
+      - 1.4
+      range:
+      - -1.4
+      - 1.4
+    trainable: true
+    type: uniform
+  noise_model.rms:
+    trainable: false
+    type: fixed
+    val: 0.01
+  observation_model.T:
+    trainable: false
+    type: fixed
+    val: 1000.0
+  observation_model.back_mag:
+    fitting:
+      bounds:
+      - 6.3999999999999995
+      - 45.6
+    sampling:
+      bounds:
+      - 6.3999999999999995
+      - 45.6
+      range:
+      - 6.3999999999999995
+      - 45.6
+    trainable: true
+    type: uniform
+  observation_model.fore_mag:
+    fitting:
+      bounds:
+      - 6.3999999999999995
+      - 45.6
+    sampling:
+      bounds:
+      - 6.3999999999999995
+      - 45.6
+      range:
+      - 6.3999999999999995
+      - 45.6
+    trainable: true
+    type: uniform
+  observation_model.gain:
+    trainable: false
+    type: fixed
+    val: 1.0
+  observation_model.limt_mag:
+    trainable: false
+    type: fixed
+    val: 25.0
+  observation_model.zeropoint:
+    trainable: false
+    type: fixed
+    val: 30.0
+  psf_model.fwhm:
+    trainable: false
+    type: fixed
+    val: 0.7
+  shear_model.gamma1:
+    fitting:
+      bounds:
+      - -0.14271587759256363
+      - 0.14262664943933487
+    sampling:
+      bounds:
+      - -0.14
+      - 0.14
+      range:
+      - -0.14
+      - 0.14
+    trainable: true
+    type: uniform
+  shear_model.gamma2:
+    fitting:
+      bounds:
+      - -0.14276088312268256
+      - 0.1427690042555332
+    sampling:
+      bounds:
+      - -0.14
+      - 0.14
+      range:
+      - -0.14
+      - 0.14
+    trainable: true
+    type: uniform
+  source_light_model.PA:
+    fitting:
+      bounds:
+      - -0.6722358703613281
+      - 3.8138484001159667
+    sampling:
+      bounds:
+      - -0.6283185307179586
+      - 3.7699111843077517
+      range:
+      - -0.6283185307179586
+      - 3.7699111843077517
+    trainable: true
+    type: uniform
+  source_light_model.Re:
+    fitting:
+      bounds:
+      - 0.04487654946744442
+      - 0.8983065671473741
+    sampling:
+      bounds:
+      - 0.05
+      - 0.89
+      range:
+      - 0.05
+      - 0.89
+    trainable: true
+    type: uniform
+  source_light_model.n:
+    fitting:
+      bounds:
+      - 0.399496533870697
+      - 10.691972992420197
+    sampling:
+      bounds:
+      - 0.5
+      - 10.65
+      range:
+      - 0.5
+      - 10.65
+    trainable: true
+    type: uniform
+  source_light_model.q:
+    fitting:
+      bounds:
+      - 0.030640769340097906
+      - 1.0095564429089428
+    sampling:
+      bounds:
+      - 0.03999999999999998
+      - 1.0
+      range:
+      - 0.03999999999999998
+      - 1.0
+    trainable: true
+    type: uniform
+  source_light_model.x0:
+    fitting:
+      bounds:
+      - -4.218549566268921
+      - 4.252608137130737
+    sampling:
+      bounds:
+      - -4.76
+      - 4.76
+      range:
+      - -4.76
+      - 4.76
+    trainable: true
+    type: uniform
+  source_light_model.y0:
+    fitting:
+      bounds:
+      - -3.840179536342621
+      - 4.309146258831024
+    sampling:
+      bounds:
+      - -4.76
+      - 4.76
+      range:
+      - -4.76
+      - 4.76
+    trainable: true
+    type: uniform
+lsst:
+  T:
+  - 30000
+  - 30000
+  - 30000
+  - 30000
+  - 30000
+  - 30000
+  band_num: 6
+  bands:
+  - lsst_u
+  - lsst_g
+  - lsst_r
+  - lsst_i
+  - lsst_z
+  - lsst_y
+  fov: 12.8
+  fwhm:
+  - 0.92
+  - 0.87
+  - 0.83
+  - 0.8
+  - 0.78
+  - 0.76
+  image_size: 64
+  limt_mags:
+  - 23.7
+  - 25.0
+  - 24.5
+  - 24.1
+  - 23.6
+  - 22.6
+  pixel_scale: 0.2
+  zeropoints:
+  - 26.5
+  - 28.5
+  - 28.4
+  - 28.4
+  - 27.8
+  - 26.8
+shared_paras:
+- - mass_model.x0
+  - lens_light_model.x0
+- - mass_model.y0
+  - lens_light_model.y0
+- - mass_model.PA
+  - lens_light_model.PA
+- - mass_model.q
+  - lens_light_model.q
+simulation:
+  backend: torch
+  mapping:
+    mass_profile: elliptical_power_law
+    method: analytic
+  parameter_modes:
+    lens_light_model.Re: per_band
+  params:
+    add_noise: true
+simulator_setup:
+  path_num: 1
+  simulator: torch
